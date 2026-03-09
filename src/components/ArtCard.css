@@ -1,0 +1,36 @@
+.art-card{
+  width:260px;
+  height:380px;
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 20px rgba(0,0,0,0.2);
+  transition:0.3s;
+  cursor:pointer;
+}
+
+.art-card:hover{
+  transform:translateY(-8px);
+}
+
+.art-image img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.art-content{
+  text-align:center;
+  /* padding:10px; */
+}
+
+.art-content h3{
+  font-size:18px;
+  color:#333;
+}
+
+.art-description{
+  /* padding:10px 15px; */
+  font-size:14px;
+  color:#555;
+}
