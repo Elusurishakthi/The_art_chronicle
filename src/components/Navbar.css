@@ -1,0 +1,190 @@
+/* .navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+color:white;
+}
+
+.navLinks{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.link{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+.loginBtn{
+padding:8px 18px;
+border:1px solid #ff9800;
+border-radius:6px;
+color:#ff9800;
+text-decoration:none;
+}
+
+.signupBtn{
+padding:8px 18px;
+background:#ff9800;
+border-radius:6px;
+color:white;
+text-decoration:none;
+}
+
+.uploadBtn{
+padding:8px 18px;
+background:#2bb800;
+border-radius:6px;
+color:white;
+text-decoration:none;
+}
+
+.logoutBtn{
+padding:8px 18px;
+background:#ff4d4d;
+border:none;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+
+/* Hamburger */
+
+/* .hamburger{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* MOBILE */
+
+/* @media (max-width:768px){
+
+.hamburger{
+display:block;
+}
+
+.navLinks{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+
+background:#111;
+
+flex-direction:column;
+align-items:center;
+
+gap:20px;
+padding:20px;
+
+display:none;
+}
+
+.navLinks.active{
+display:flex;
+}
+
+}  */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+color:white;
+
+position:relative;   /* added */
+z-index:1000;        /* added */
+}
+
+.navLinks{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.link{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+.loginBtn{
+padding:8px 18px;
+border:1px solid #ff9800;
+border-radius:6px;
+color:#ff9800;
+text-decoration:none;
+}
+
+.signupBtn{
+padding:8px 18px;
+background:#ff9800;
+border-radius:6px;
+color:white;
+text-decoration:none;
+}
+
+.uploadBtn{
+padding:8px 18px;
+background:#2bb800;
+border-radius:6px;
+color:white;
+text-decoration:none;
+}
+
+.logoutBtn{
+padding:8px 18px;
+background:#ff4d4d;
+border:none;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+
+/* Hamburger */
+
+.hamburger{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+.hamburger{
+display:block;
+}
+
+.navLinks{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+
+background:#111;
+
+flex-direction:column;
+align-items:center;
+
+gap:20px;
+padding:20px;
+
+display:none;
+
+z-index:9999;  /* added to bring menu above page */
+}
+
+.navLinks.active{
+display:flex;
+}
+
+}
